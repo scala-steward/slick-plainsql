@@ -9,7 +9,7 @@ mergifyExtraConditions := Seq(
 )
 libraryDependencies ++= List(
   "org.slf4j"      % "slf4j-nop" % "2.0.20",
-  "com.h2database" % "h2"        % "2.5.252"
+  "com.h2database" % "h2"        % "2.6.260"
 )
 
 scalacOptions += "-deprecation"
